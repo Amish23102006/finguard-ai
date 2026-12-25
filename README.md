@@ -111,3 +111,7 @@ pytest
 **Amish Chaturvedi**, B.Tech CSE (AI & ML), VIT Bhopal
 
 [LinkedIn](https://www.linkedin.com/in/amish-chaturvedi-756606333/) · [GitHub](https://github.com/Amish23102006) · [Email](mailto:chaturvediamish06@gmail.com)
+
+## AI assistance
+
+Parts of this repository were drafted with an AI coding assistant. The author designed the system, reviewed and tested all code, and can explain every component.
